@@ -1,0 +1,14 @@
+# ImageRename Pro - Dependencies
+# ===============================
+
+# GUI support for folder selection
+# tkinter  # Usually included with Python
+
+# Progress bar with real-time updates
+tqdm>=4.64.0
+
+# Cross-platform colored terminal output
+colorama>=0.4.4
+
+# Standard library modules (no installation needed):
+# - os, sys, re, shutil, pathlib, typing, logging, datetime, argparse
